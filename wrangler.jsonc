@@ -1,0 +1,10 @@
+// Muthaiga Residency: concept real estate website by Pixel Protocol (separate from the studio site)
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "muthaiga-residency",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true }
+}

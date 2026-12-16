@@ -1,0 +1,158 @@
+{
+  "_comment": "Edit homes here, then run: npm run deploy.  mode = sale or rent.  price = KSh (rent = per month).  photo = an id in data/photos.json.  tag (optional) = New, Reduced, Furnished.  Prices checked against Kenyan property sites (Kenya Property Centre, PropertyPro, BuyRentKenya, Jiji) in Nov 2026.",
+  "listings": [
+    {
+      "id": "garden-family-home",
+      "mode": "sale",
+      "title": "Garden family home",
+      "area": "Muthaiga",
+      "price": 185000000,
+      "beds": 5,
+      "baths": 5,
+      "size": "0.75 acre",
+      "features": [
+        "Swimming pool",
+        "Mature garden",
+        "Staff quarters",
+        "Borehole"
+      ],
+      "photo": "sale-1",
+      "tag": "New"
+    },
+    {
+      "id": "modern-villa-north",
+      "mode": "sale",
+      "title": "Modern villa",
+      "area": "Muthaiga North",
+      "price": 120000000,
+      "beds": 4,
+      "baths": 4,
+      "size": "0.5 acre",
+      "features": [
+        "Open-plan kitchen",
+        "Solar power",
+        "Gated street"
+      ],
+      "photo": "sale-2"
+    },
+    {
+      "id": "colonial-residence",
+      "mode": "sale",
+      "title": "Classic colonial residence",
+      "area": "Muthaiga",
+      "price": 420000000,
+      "beds": 6,
+      "baths": 6,
+      "size": "2 acres",
+      "features": [
+        "Swimming pool",
+        "Tennis court",
+        "Staff quarters",
+        "Guest cottage"
+      ],
+      "photo": "sale-3"
+    },
+    {
+      "id": "townhouse-sale",
+      "mode": "sale",
+      "title": "Townhouse in a gated compound",
+      "area": "Muthaiga North",
+      "price": 65000000,
+      "beds": 4,
+      "baths": 4,
+      "size": "320 m²",
+      "features": [
+        "Shared pool",
+        "24-hour security",
+        "Private garden"
+      ],
+      "photo": "sale-4",
+      "tag": "Reduced"
+    },
+    {
+      "id": "contemporary-pool-home",
+      "mode": "sale",
+      "title": "Contemporary home with pool",
+      "area": "Muthaiga",
+      "price": 250000000,
+      "beds": 5,
+      "baths": 6,
+      "size": "1 acre",
+      "features": [
+        "Swimming pool",
+        "Home office",
+        "Solar power",
+        "Staff quarters"
+      ],
+      "photo": "sale-5"
+    },
+    {
+      "id": "furnished-family-home",
+      "mode": "rent",
+      "title": "Furnished family home",
+      "area": "Muthaiga",
+      "price": 600000,
+      "beds": 5,
+      "baths": 5,
+      "size": "1 acre",
+      "features": [
+        "Fully furnished",
+        "Swimming pool",
+        "Staff quarters"
+      ],
+      "photo": "rent-1",
+      "tag": "Furnished"
+    },
+    {
+      "id": "garden-apartment",
+      "mode": "rent",
+      "title": "Garden apartment",
+      "area": "Muthaiga North",
+      "price": 150000,
+      "beds": 3,
+      "baths": 3,
+      "size": "210 m²",
+      "features": [
+        "Gym",
+        "Backup generator",
+        "Lift",
+        "Children's play area"
+      ],
+      "photo": "rent-2"
+    },
+    {
+      "id": "townhouse-rent",
+      "mode": "rent",
+      "title": "Family townhouse",
+      "area": "Muthaiga North",
+      "price": 280000,
+      "beds": 4,
+      "baths": 4,
+      "size": "300 m²",
+      "features": [
+        "Shared pool",
+        "24-hour security",
+        "Garden"
+      ],
+      "photo": "rent-3",
+      "tag": "New"
+    },
+    {
+      "id": "executive-residence",
+      "mode": "rent",
+      "title": "Executive residence",
+      "area": "Muthaiga",
+      "price": 650000,
+      "beds": 6,
+      "baths": 6,
+      "size": "1.5 acres",
+      "features": [
+        "Swimming pool",
+        "Guest wing",
+        "Staff quarters",
+        "Borehole"
+      ],
+      "photo": "rent-4"
+    }
+  ]
+}

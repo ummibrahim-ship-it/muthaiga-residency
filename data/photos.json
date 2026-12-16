@@ -1,0 +1,93 @@
+{
+ "_comment": "Photos from Unsplash (unsplash.com/license). Loaded from Unsplash servers and credited in the footer, as the Unsplash API rules require.",
+ "photos": {
+  "hero": {
+   "id": "_TPTXZd9mOo",
+   "raw": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwdmlsbGElMjBzd2ltbWluZyUyMHBvb2x8ZW58MHwwfHx8MTc5NzQyMjU5M3ww&ixlib=rb-4.1.0",
+   "user": "Ярослав Алексеенко",
+   "ulink": "https://unsplash.com/@webaliser",
+   "dl": "https://api.unsplash.com/photos/_TPTXZd9mOo/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwdmlsbGElMjBzd2ltbWluZyUyMHBvb2x8ZW58MHwwfHx8MTc5NzQyMjU5M3ww",
+   "alt": "white and brown concrete building under blue sky during daytime"
+  },
+  "sale-1": {
+   "id": "HHGlUzVvmeg",
+   "raw": "https://images.unsplash.com/photo-1759355787118-7b48305965d8?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8OXx8bHV4dXJ5JTIwaG91c2UlMjBleHRlcmlvciUyMGdhcmRlbnxlbnwwfDB8fHwxNzk3NDIyNTkyfDA&ixlib=rb-4.1.0",
+   "user": "ubeyonroad",
+   "ulink": "https://unsplash.com/@ubeyonroad",
+   "dl": "https://api.unsplash.com/photos/HHGlUzVvmeg/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8OXx8bHV4dXJ5JTIwaG91c2UlMjBleHRlcmlvciUyMGdhcmRlbnxlbnwwfDB8fHwxNzk3NDIyNTkyfDA",
+   "alt": "White mansion with manicured hedges and flowers"
+  },
+  "sale-2": {
+   "id": "xFMCNp4CW38",
+   "raw": "https://images.unsplash.com/photo-1777115470083-950377731c61?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MTF8fGx1eHVyeSUyMGhvdXNlJTIwZXh0ZXJpb3IlMjBnYXJkZW58ZW58MHwwfHx8MTc5NzQyMjU5Mnww&ixlib=rb-4.1.0",
+   "user": "WILLIAN REIS",
+   "ulink": "https://unsplash.com/@wriopomba",
+   "dl": "https://api.unsplash.com/photos/xFMCNp4CW38/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MTF8fGx1eHVyeSUyMGhvdXNlJTIwZXh0ZXJpb3IlMjBnYXJkZW58ZW58MHwwfHx8MTc5NzQyMjU5Mnww",
+   "alt": "Modern house with geometric design and lush landscaping"
+  },
+  "sale-3": {
+   "id": "lx-FLZx3iQk",
+   "raw": "https://images.unsplash.com/photo-1759355787174-044355f63c55?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MTJ8fGNvbG9uaWFsJTIwc3R5bGUlMjBob3VzZSUyMGxhd258ZW58MHwwfHx8MTc5NzQyMjU5M3ww&ixlib=rb-4.1.0",
+   "user": "ubeyonroad",
+   "ulink": "https://unsplash.com/@ubeyonroad",
+   "dl": "https://api.unsplash.com/photos/lx-FLZx3iQk/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MTJ8fGNvbG9uaWFsJTIwc3R5bGUlMjBob3VzZSUyMGxhd258ZW58MHwwfHx8MTc5NzQyMjU5M3ww",
+   "alt": "A white stucco house with a red tile roof"
+  },
+  "sale-4": {
+   "id": "zVCHXZ_64CM",
+   "raw": "https://images.unsplash.com/photo-1774939234418-a61a50a28a40?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MTR8fHRvd25ob3VzZSUyMGV4dGVyaW9yJTIwbW9kZXJufGVufDB8MHx8fDE3OTc0MjI1OTR8MA&ixlib=rb-4.1.0",
+   "user": "Ngoc Nguyen Phuong",
+   "ulink": "https://unsplash.com/@natalienpngoc",
+   "dl": "https://api.unsplash.com/photos/zVCHXZ_64CM/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MTR8fHRvd25ob3VzZSUyMGV4dGVyaW9yJTIwbW9kZXJufGVufDB8MHx8fDE3OTc0MjI1OTR8MA",
+   "alt": "Modern residential building surrounded by lush greenery and trees"
+  },
+  "sale-5": {
+   "id": "tVzyDSV84w8",
+   "raw": "https://images.unsplash.com/photo-1613977257592-4871e5fcd7c4?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8bW9kZXJuJTIwdmlsbGElMjBzd2ltbWluZyUyMHBvb2x8ZW58MHwwfHx8MTc5NzQyMjU5M3ww&ixlib=rb-4.1.0",
+   "user": "John Fornander",
+   "ulink": "https://unsplash.com/@johnfo",
+   "dl": "https://api.unsplash.com/photos/tVzyDSV84w8/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8bW9kZXJuJTIwdmlsbGElMjBzd2ltbWluZyUyMHBvb2x8ZW58MHwwfHx8MTc5NzQyMjU5M3ww",
+   "alt": "A modern white villa with a swimming pool and outdoor lounge area"
+  },
+  "rent-1": {
+   "id": "E1NWTbYYofk",
+   "raw": "https://images.unsplash.com/photo-1704040686428-7534b262d0d8?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8M3x8bHV4dXJ5JTIwbGl2aW5nJTIwcm9vbSUyMGludGVyaW9yfGVufDB8MHx8fDE3OTc0MjI1OTR8MA&ixlib=rb-4.1.0",
+   "user": "Ariel Domenden",
+   "ulink": "https://unsplash.com/@hypvisual",
+   "dl": "https://api.unsplash.com/photos/E1NWTbYYofk/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8M3x8bHV4dXJ5JTIwbGl2aW5nJTIwcm9vbSUyMGludGVyaW9yfGVufDB8MHx8fDE3OTc0MjI1OTR8MA",
+   "alt": "a living room filled with furniture and a large window"
+  },
+  "rent-2": {
+   "id": "XaR3sYHV1gY",
+   "raw": "https://images.unsplash.com/photo-1781231444047-3736480fa5f9?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8NHx8dG93bmhvdXNlJTIwZXh0ZXJpb3IlMjBtb2Rlcm58ZW58MHwwfHx8MTc5NzQyMjU5M3ww&ixlib=rb-4.1.0",
+   "user": "Shanjir H | Photo4life AU",
+   "ulink": "https://unsplash.com/@shanjir",
+   "dl": "https://api.unsplash.com/photos/XaR3sYHV1gY/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8NHx8dG93bmhvdXNlJTIwZXh0ZXJpb3IlMjBtb2Rlcm58ZW58MHwwfHx8MTc5NzQyMjU5M3ww",
+   "alt": "Modern apartment building with trees against a cloudy sky"
+  },
+  "rent-3": {
+   "id": "KvWY0oWWqjw",
+   "raw": "https://images.unsplash.com/photo-1790214120388-944c0187239c?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8Mnx8dG93bmhvdXNlJTIwZXh0ZXJpb3IlMjBtb2Rlcm58ZW58MHwwfHx8MTc5NzQyMjU5M3ww&ixlib=rb-4.1.0",
+   "user": "nad Assa",
+   "ulink": "https://unsplash.com/@assa_999",
+   "dl": "https://api.unsplash.com/photos/KvWY0oWWqjw/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8Mnx8dG93bmhvdXNlJTIwZXh0ZXJpb3IlMjBtb2Rlcm58ZW58MHwwfHx8MTc5NzQyMjU5M3ww",
+   "alt": "Modern apartment building with wooden louvers and glass balconies above a parking area"
+  },
+  "rent-4": {
+   "id": "PceWgaTdE6g",
+   "raw": "https://images.unsplash.com/photo-1780245989792-99d26ddfb5c2?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8Y29sb25pYWwlMjBzdHlsZSUyMGhvdXNlJTIwbGF3bnxlbnwwfDB8fHwxNzk3NDIyNTkzfDA&ixlib=rb-4.1.0",
+   "user": "Magic Fan",
+   "ulink": "https://unsplash.com/@magicunsplash",
+   "dl": "https://api.unsplash.com/photos/PceWgaTdE6g/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8Y29sb25pYWwlMjBzdHlsZSUyMGhvdXNlJTIwbGF3bnxlbnwwfDB8fHwxNzk3NDIyNTkzfDA",
+   "alt": "An elegant house with green vines and a curved driveway"
+  },
+  "area": {
+   "id": "6uEOhDZyLm0",
+   "raw": "https://images.unsplash.com/photo-1713011640773-4fe7314fac27?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8amFjYXJhbmRhJTIwdHJlZSUyMHN0cmVldHxlbnwwfDB8fHwxNzk3NDIyNTk0fDA&ixlib=rb-4.1.0",
+   "user": "Niel de Villiers",
+   "ulink": "https://unsplash.com/@speedxo",
+   "dl": "https://api.unsplash.com/photos/6uEOhDZyLm0/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8amFjYXJhbmRhJTIwdHJlZSUyMHN0cmVldHxlbnwwfDB8fHwxNzk3NDIyNTk0fDA",
+   "alt": "a street lined with trees with purple flowers"
+  }
+ }
+}
