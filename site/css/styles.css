@@ -248,3 +248,41 @@ html:not(.js) .filters, html:not(.js) .finder { display: none; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Moving photos ------------------------------------------------------------
+   Photos slowly zoom and drift, and float a little as you scroll
+   (data-parallax in index.html, handled in js/main.js).
+   All motion stops for visitors who choose "reduce motion". */
+.motion { overflow: hidden; }
+.motion img { display: block; width: 100%; height: 100%; object-fit: cover; animation: drift 22s ease-in-out infinite alternate; transform-origin: 60% 45%; }
+.motion--b img { transform-origin: 30% 60%; animation-duration: 26s; animation-delay: -7s; }
+@keyframes drift {
+  0%   { transform: scale(1.04) translate3d(0, 0, 0); }
+  50%  { transform: scale(1.12) translate3d(-1.5%, -1%, 0); }
+  100% { transform: scale(1.18) translate3d(1.5%, -2%, 0); }
+}
+[data-parallax] { will-change: translate; }
+.hero__bg { animation: zoom 2.4s var(--ease) both, heroDrift 28s ease-in-out 2.4s infinite alternate; transform-origin: 55% 45%; }
+@keyframes heroDrift { from { transform: scale(1); } to { transform: scale(1.12) translate3d(-1.5%, -1%, 0); } }
+
+/* Area photo frame */
+.area__frame { border-radius: 26px; box-shadow: 0 40px 70px -40px rgb(15 52 96 / .6); }
+.area__frame .area__img { border-radius: 0; box-shadow: none; }
+
+/* Inside the homes gallery */
+.gallery { display: grid; gap: 1.75rem; margin-top: clamp(2rem, 5vw, 3rem); }
+.gallery figure { position: relative; margin: 0; }
+.gallery .motion { border-radius: 22px; height: 100%; box-shadow: 0 30px 60px -36px rgb(15 52 96 / .55); }
+.gallery__big .motion { aspect-ratio: 9 / 6.6; }
+.gallery__a .motion, .gallery__b .motion { aspect-ratio: 4 / 3; }
+.gallery figcaption {
+  position: absolute; left: 1rem; bottom: 1rem; padding: .45rem .95rem; border-radius: 999px;
+  background: rgb(255 255 255 / .94); color: var(--text); font-size: .88rem; font-weight: 600;
+  box-shadow: 0 10px 24px -12px rgb(15 52 96 / .5);
+}
+@media (min-width: 760px) {
+  .gallery { grid-template-columns: 1.5fr 1fr; grid-template-rows: auto auto; gap: 1.25rem; }
+  .gallery__big { grid-row: 1 / 3; }
+  .gallery__big .motion { aspect-ratio: auto; min-height: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { [data-parallax] { translate: none !important; } }

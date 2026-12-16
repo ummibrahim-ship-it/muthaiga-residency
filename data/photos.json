@@ -88,6 +88,30 @@
    "ulink": "https://unsplash.com/@speedxo",
    "dl": "https://api.unsplash.com/photos/6uEOhDZyLm0/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8amFjYXJhbmRhJTIwdHJlZSUyMHN0cmVldHxlbnwwfDB8fHwxNzk3NDIyNTk0fDA",
    "alt": "a street lined with trees with purple flowers"
+  },
+  "living": {
+   "id": "LqGf5UvHCZ8",
+   "raw": "https://images.unsplash.com/photo-1757924461488-ef9ad0670978?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8bHV4dXJ5JTIwbGl2aW5nJTIwcm9vbSUyMGludGVyaW9yfGVufDF8MHx8fDE3OTc0NDQzNjd8MA&ixlib=rb-4.1.0",
+   "user": "Aalo Lens",
+   "ulink": "https://unsplash.com/@aalolens",
+   "dl": "https://api.unsplash.com/photos/LqGf5UvHCZ8/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8bHV4dXJ5JTIwbGl2aW5nJTIwcm9vbSUyMGludGVyaW9yfGVufDF8MHx8fDE3OTc0NDQzNjd8MA",
+   "alt": "A bright open-plan living room with tall windows onto a garden"
+  },
+  "kitchen": {
+   "id": "UPbYh3A5cdg",
+   "raw": "https://images.unsplash.com/photo-1628745277862-bc0b2d68c50c?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwdmlsbGElMjBraXRjaGVuJTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5NzQ0NDM2OHww&ixlib=rb-4.1.0",
+   "user": "Zac Gudakov",
+   "ulink": "https://unsplash.com/@zacgudakov",
+   "dl": "https://api.unsplash.com/photos/UPbYh3A5cdg/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwdmlsbGElMjBraXRjaGVuJTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5NzQ0NDM2OHww",
+   "alt": "A modern kitchen with a large island and a view of the garden"
+  },
+  "garden": {
+   "id": "u9V4VWXL5kQ",
+   "raw": "https://images.unsplash.com/photo-1790276319953-a24042120d6b?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8bHV4dXJ5JTIwaG9tZSUyMGdhcmRlbiUyMHBvb2wlMjBldmVuaW5nfGVufDF8MHx8fDE3OTc0NDQzNjh8MA&ixlib=rb-4.1.0",
+   "user": "Rosemary Media",
+   "ulink": "https://unsplash.com/@rosemarymedia",
+   "dl": "https://api.unsplash.com/photos/u9V4VWXL5kQ/download?ixid=M3wxMTY0OTE4fDB8MXxzZWFyY2h8N3x8bHV4dXJ5JTIwaG9tZSUyMGdhcmRlbiUyMHBvb2wlMjBldmVuaW5nfGVufDF8MHx8fDE3OTc0NDQzNjh8MA",
+   "alt": "A garden terrace with palm trees beside a swimming pool"
   }
  }
 }

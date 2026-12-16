@@ -130,6 +130,26 @@
     });
   }
 
+  /* Floating photos: move gently at their own speed while scrolling */
+  var floaters = document.querySelectorAll('[data-parallax]');
+  if (floaters.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var ticking = false;
+    var update = function () {
+      var vh = window.innerHeight;
+      floaters.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        var speed = parseFloat(el.getAttribute('data-parallax')) || 0.1;
+        el.style.translate = '0 ' + ((r.top + r.height / 2 - vh / 2) * -speed).toFixed(1) + 'px';
+      });
+      ticking = false;
+    };
+    var request = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    update();
+    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('resize', request);
+  }
+
   /* Scroll reveal */
   var items = document.querySelectorAll('.reveal');
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
